@@ -693,6 +693,25 @@ footer .wrap{padding-block:22px}
 .manifest :focus-visible,.band-plum :focus-visible,.cs-hero.dark :focus-visible,#contact :focus-visible,footer :focus-visible{outline-color:var(--cream);box-shadow:0 0 0 3px var(--plum)}
 .ask-bar:focus-within{outline:3px solid var(--plum);outline-offset:3px}
 .ask-bar input:focus-visible{outline:none;box-shadow:none}
+
+.E #e-about{overflow:hidden}
+/* About: Polaroid moment (cream frame, pink circle, red star) */
+.E #e-about .portrait{position:relative;max-width:400px;margin:0 auto 0 4%;padding:24px 0}
+.E #e-about .portrait .pc{position:absolute;z-index:0;width:72%;aspect-ratio:1;border-radius:50%;background:#F7A8CC;right:-22%;top:22%}
+.E #e-about .pol{position:relative;z-index:1;margin:0;background:var(--cream);padding:18px 18px 0;transform:rotate(4deg);box-shadow:0 10px 24px -20px rgba(32,32,29,.5)}
+.E #e-about .pol img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 15%;border-radius:0;background:#E2DCCB}
+.E #e-about .pol figcaption{font:italic 400 clamp(24px,2.4vw,32px)/1 var(--serif);text-align:center;padding:18px 0 24px;color:var(--plum)}
+.E #e-about .pstar{position:absolute;z-index:2;width:30%;left:-10%;bottom:0;transform:rotate(-6deg)}
+@media(max-width:900px){.E #e-about .portrait{max-width:320px;margin:0 auto 0 8px}.E #e-about .portrait .pc{right:-14%}}
+
+/* Contact: quiet copy icon instead of a filled button */
+.copy-icon{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:0;background:none;color:rgba(255,253,245,.75);cursor:pointer;transition:color .2s}
+.copy-icon:hover{color:var(--butter)}
+.copy-icon .i-done,.copy-icon.done .i-copy{display:none}
+.copy-icon.done .i-done{display:block}
+.copy-icon.done{color:var(--butter)}
+.copy-msg{font:600 15px/1 var(--sans);letter-spacing:0;color:var(--butter)}
+#contact .email{gap:12px}
 </style>
 </head>
 <body>
@@ -716,7 +735,7 @@ footer .wrap{padding-block:22px}
 <section class="manifest" id="e-expertise"><div class="k">What I bring</div><h2>Good design starts <em>before the screen.</em></h2><div class="expertise"><article><svg class="ill" viewBox="0 0 56 56" aria-hidden="true"><circle cx="22" cy="28" r="20" fill="#FFFDF5"/><circle cx="38" cy="30" r="12" fill="#FFDC37"/></svg><h3>Customer insights & discovery</h3><p>Uncovering unmet needs and questioning assumptions before committing to a solution.</p></article><article><svg class="ill" viewBox="0 0 56 56" aria-hidden="true"><rect x="6" y="30" width="44" height="12" fill="#ED382C" transform="rotate(-20 28 36)"/><circle cx="44" cy="16" r="9" fill="#FFDC37"/></svg><h3>Product strategy</h3><p>Connecting customer insights with business objectives to shape product direction.</p></article><article><svg class="ill" viewBox="0 0 56 56" aria-hidden="true"><circle cx="20" cy="22" r="13" fill="#FFDC37"/><circle cx="36" cy="22" r="13" fill="#F7A8CC"/><circle cx="28" cy="37" r="13" fill="#C5DF75"/></svg><h3>Systems thinking & complex products</h3><p>Making interconnected workflows and business rules easier to understand and evolve.</p></article><article><svg class="ill" viewBox="0 0 56 56" aria-hidden="true"><rect x="6" y="14" width="34" height="34" fill="#FFFDF5"/><path d="M42 6l3.5 10.5L56 20l-10.5 3.5L42 34l-3.5-10.5L28 20l10.5-3.5z" fill="#FFDC37"/></svg><h3>AI & product innovation</h3><p>Designing intelligent experiences with trust, transparency and human control.</p></article><article><svg class="ill" viewBox="0 0 56 56" aria-hidden="true"><circle cx="18" cy="28" r="14" fill="#F7A8CC"/><circle cx="38" cy="28" r="14" fill="#FFFDF5"/><circle cx="28" cy="28" r="5" fill="#ED382C"/></svg><h3>Facilitation & design leadership</h3><p>Bringing perspectives together and making complex decisions tangible.</p></article></div></section><section id="e-work"><h2>Selected <em>work.</em></h2><p>A selection of complex problems, product decisions and measurable outcomes.</p><div class="cases" id="e-cases"></div><p class="all"><a class="link" href="#work">View all work</a></p></section>
 
 
-<section id="e-about"><div class="split"><div><h2>A curious mind. <em>A pair of hands.</em></h2><p>I'm drawn to problems that don't have obvious answers. My work sits somewhere between understanding people, untangling complex systems and figuring out what a product could become. Outside work, I'm usually making something. For me, making things and making sense of things aren't all that different.</p><p class="more"><a class="link" href="#about">More about me</a></p></div><div><div class="portrait"><img src="jess-portrait.webp" alt="Jess portrait" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span hidden>Portrait placeholder<br>Original photograph needed</span></div></div></div></section>
+<section id="e-about"><div class="split"><div><h2>A curious mind. <em>A pair of hands.</em></h2><p>I'm drawn to problems that don't have obvious answers. My work sits somewhere between understanding people, untangling complex systems and figuring out what a product could become. Outside work, I'm usually making something. For me, making things and making sense of things aren't all that different.</p><p class="more"><a class="link" href="#about">More about me</a></p></div><div><div class="portrait"><span class="pc" aria-hidden="true"></span><figure class="pol"><img src="jess-portrait.webp" alt="Jess portrait" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span hidden>Portrait placeholder<br>Original photograph needed</span><figcaption>That's me!</figcaption></figure><svg class="pstar" viewBox="0 0 100 100" aria-hidden="true"><path d="M30 0L46 34 96 22 58 50 98 92 44 70 16 100 22 62 0 30 32 40Z" fill="#243DDC"/></svg></div></div></div></section>
 <section class="play" id="e-play"><h2>This used to be <em>my playground.</em></h2><p>A curated collection of things I make when nobody writes a brief.</p><div class="gallery" style="margin-top:30px"><div><div class="sample" style="background:#ffdc37">Painting<br>photo here</div></div><div><div class="sample" style="background:#243ddc;color:white">Embroidery<br>detail here</div></div><div><div class="sample">Paper<br>experiment here</div></div></div></section>
 </main>
 
@@ -829,7 +848,7 @@ footer .wrap{padding-block:22px}
     <div class="sec-head" style="margin-bottom:0"><p class="label">Contact</p><h2>Let's work <mark>together</mark>.</h2>
       <p class="muted" style="font-size:20px">I'm open to senior and lead product design, product strategy and strategic design roles. I'd love to talk.</p></div>
     <div class="contact-rows">
-      <p class="email"><span id="email">jessicaferian@gmail.com</span><button class="pill-btn small" id="copy" type="button">Copy</button></p>
+      <p class="email"><span id="email">jessicaferian@gmail.com</span><button class="copy-icon" id="copy" type="button" aria-label="Copy email address" title="Copy email address"><svg class="i-copy" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="i-done" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button><span class="copy-msg" id="copyMsg" role="status" aria-live="polite"></span></p>
       <a class="link" href="https://www.linkedin.com/in/jessferian/" target="_blank" rel="noopener">LinkedIn</a>
       <a class="link" id="cvLink" href="#contact" target="_blank" rel="noopener" hidden>Download CV</a>
     </div>
@@ -1188,11 +1207,12 @@ function route(){
 window.addEventListener("hashchange", route);
 route();
 
-document.getElementById("copy").addEventListener("click", async (e) => {
+document.getElementById("copy").addEventListener("click", async () => {
+  const btn = document.getElementById("copy"), msg = document.getElementById("copyMsg");
   const txt = document.getElementById("email").textContent.trim();
-  try { await navigator.clipboard.writeText(txt); e.target.textContent = "Copied"; }
-  catch { const r = document.createRange(); r.selectNodeContents(document.getElementById("email")); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); e.target.textContent = "Selected"; }
-  setTimeout(()=> e.target.textContent = "Copy", 1600);
+  try { await navigator.clipboard.writeText(txt); msg.textContent = "Copied"; btn.classList.add("done"); }
+  catch { const r = document.createRange(); r.selectNodeContents(document.getElementById("email")); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); msg.textContent = "Selected, press Cmd+C to copy"; }
+  clearTimeout(btn._t); btn._t = setTimeout(()=>{ msg.textContent = ""; btn.classList.remove("done"); }, 1800);
 });
 
 // Hero character: the eye follows the pointer (off for reduced motion, touch, and when Home is hidden)
