@@ -6,10 +6,10 @@
 <meta name="description" content="Jess Ferian, Senior Product Designer. Case studies in customer research, product direction, automation and responsible AI from Nexgate at Carsales.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ccircle cx=%2250%22 cy=%2250%22 r=%2250%22 fill=%22%23FFE36E%22/%3E%3Ctext x=%2250%22 y=%2268%22 font-size=%2256%22 text-anchor=%22middle%22 font-family=%22Georgia%22 fill=%22%2334122B%22%3EJ%3C/text%3E%3C/svg%3E">
 <style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
-<title>Jess · Product Design</title>
+<title>Jess Ferian · Product Design</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap">
 <style>
 /* ============ PORTFOLIO RULES ============
    Colour: cream page, plum text, ONE accent (butter) used as a fill only (buttons, highlighter, icons).
@@ -24,20 +24,23 @@
    Single bright theme by choice; every colour is set explicitly. */
 :root{
   /* colour */
-  --cream:#FFF8EC;
+  --cream:#FFFDF5;
   --white:#FFFFFF;
-  --plum:#34122B;
-  --plum-2:#6E4C62;
-  --line:rgba(52,18,43,.14);
-  --butter:#FFE36E;
+  --plum:#20201D;
+  --plum-2:#55534C;
+  --line:rgba(32,32,29,.18);
+  --butter:#FFDC37;
+  --red:#ED382C;
+  --red-ink:#B6291D;
+  --blue:#243DDC;
   /* project colours */
-  --p-mint:#C6EDCB;
-  --p-pink:#F9C3D6;
-  --p-butter:#FFEDA6;
-  --p-lilac:#DAD6FF;
+  --p-mint:#C5DF75;
+  --p-pink:#F7A8CC;
+  --p-butter:#FFDC37;
+  --p-lilac:#C9D1FF;
   /* type */
-  --serif:"Young Serif", Georgia, "Times New Roman", serif;
-  --sans:"Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --serif:"Instrument Serif", Georgia, "Times New Roman", serif;
+  --sans:"Inter Tight", system-ui, -apple-system, "Segoe UI", sans-serif;
   --t-h1:clamp(40px,5.5vw,64px);
   --t-h2:clamp(30px,4vw,40px);
   --t-h3:22px;
@@ -45,7 +48,7 @@
   --t-small:14px;
   /* space + shape */
   --s1:8px;--s2:16px;--s3:24px;--s4:32px;--s6:48px;--s12:96px;
-  --r-card:24px;--r-pill:999px;
+  --r-card:0px;--r-pill:0px;
   color-scheme:light;
   /* legacy names used by the case study data */
   --ink:var(--plum);--ink-2:var(--plum-2);--paper:var(--white);
@@ -81,7 +84,7 @@ mark{background:linear-gradient(transparent 55%,var(--butter) 55%);color:inherit
 .prose{display:flex;flex-direction:column;gap:var(--s2);max-width:65ch}
 
 /* colour bands */
-:root{--band-pink:#FFB8D9}
+:root{--band-pink:#F7A8CC}
 .band-sun{background:var(--butter)}
 .band-pink{background:var(--band-pink)}
 .band-beige{background:var(--cream)}
@@ -309,6 +312,131 @@ blockquote cite{display:block;margin-top:var(--s1);font-family:var(--sans);font-
 body.has-ask{padding-bottom:120px}
 body.has-ask footer{padding-bottom:0}
 @media (max-width:600px){.ask-bar{padding-left:18px}.chips{display:none}}
+
+/* ============ CONCEPT E THEME (Human Imprint) ============
+   Paper page, ink text, flat colour blocks: yellow hero, blue manifest, pink playground, red contact.
+   Heavy tight Inter Tight headings with one Instrument Serif italic word. Square corners everywhere. */
+body{line-height:1.6}
+.wrap{max-width:none;padding-inline:max(5vw,20px)}
+h1,h2,h3{font-family:var(--sans);font-weight:800;letter-spacing:-.05em}
+h1{font-size:clamp(48px,7vw,104px);line-height:.88;letter-spacing:-.07em}
+h2{font-size:clamp(36px,5vw,72px);line-height:.95;letter-spacing:-.055em}
+h3{font-size:24px;line-height:1.1;letter-spacing:-.03em}
+mark,.band-sun mark,.band-pink mark,.band-beige mark{background:none;font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.02em;color:var(--red-ink);padding:0 .04em}
+.band-plum mark{background:none;color:var(--butter);padding:0 .04em;border-radius:0}
+.label{font-size:12px;font-weight:800;letter-spacing:.13em;color:var(--plum)}
+.sec-head{max-width:900px}
+:focus-visible{outline-color:var(--blue);border-radius:0}
+
+/* bands */
+.band-plum{background:var(--blue);color:#fff}
+.band-plum .label,.band-plum .muted{color:#fff}
+.band-plum .card{background:transparent;border:0;border-top:1px solid rgba(255,255,255,.55);padding:18px 0 0}
+.band-plum .card p{color:rgba(255,255,255,.88)}
+.band-plum .icon{background:var(--butter)}
+.band-plum .tag{border-color:#fff}
+.band-plum .tag.on{background:var(--butter);color:var(--plum);border-color:var(--butter)}
+.sec.alt{background:var(--white)}
+
+/* buttons, links, tags */
+.btn,.band-sun .btn:not(.secondary){background:var(--plum);color:#fff;border:2px solid var(--plum);box-shadow:none;padding:13px 20px;font-size:16px;font-weight:700}
+.btn:hover{transform:none;box-shadow:none;background:var(--red);border-color:var(--red)}
+.btn.secondary{background:transparent;color:var(--plum)}
+.btn.secondary:hover{background:var(--plum);color:#fff;border-color:var(--plum)}
+.link{text-decoration-color:currentColor;text-decoration-thickness:2px}
+.link:hover{text-decoration-color:var(--red)}
+.tag{border-width:1.5px;font-weight:700}
+
+/* header */
+header.top{background:var(--butter);border-bottom:2px solid var(--plum)}
+header.top .wrap{padding-block:20px}
+.logo{font-family:var(--sans);font-weight:800;font-size:20px;letter-spacing:-.03em}
+.logo span{background:none}
+.logo i{font-style:normal;color:var(--red);display:inline-block;transition:transform .6s}
+.logo:hover i{transform:rotate(180deg)}
+nav.main{gap:clamp(14px,2.4vw,28px)}
+nav.main a:not(.btn){font-weight:700;font-size:16px;text-underline-offset:5px}
+nav.main a:not(.btn):hover{text-decoration:underline;text-decoration-thickness:2px}
+nav.main a[aria-current="page"]{text-decoration-color:var(--plum);text-decoration-thickness:2px}
+
+/* page heroes */
+.hero .lead{font-size:clamp(18px,1.5vw,20px)}
+.arch{border-radius:0;background:var(--band-pink);box-shadow:8px 8px 0 var(--plum)}
+.sticker{font-family:var(--sans);font-weight:700;font-size:14px;border-radius:0;background:var(--cream)}
+.sticker.accent{background:var(--plum);color:var(--butter)}
+.confetti.dot,.confetti.sq{border-radius:0}
+.polaroid{border-radius:0;border:2px solid var(--plum);box-shadow:8px 8px 0 var(--plum)}
+.polaroid .cap{font-style:italic;font-size:24px}
+.imgph{border-radius:0;border:2px dashed var(--plum)}
+
+/* cards and project tiles */
+.card{border:1px solid var(--plum)}
+.icon{border-radius:0}
+.pcard,.prow{border:2px solid var(--plum);border-radius:0}
+.pcard:hover,.prow:hover{transform:translate(-3px,-3px);box-shadow:6px 6px 0 var(--plum)}
+.pcard .art,.prow .art{border-bottom:2px solid var(--plum)}
+@media (min-width:801px){.prow .art{border-bottom:0;border-right:2px solid var(--plum)}}
+.pcard .kicker,.prow .kicker{font-size:12px;font-weight:800;letter-spacing:.13em;color:var(--plum)}
+.pcard .num strong,.prow .num strong,.stat strong{font-family:var(--sans);font-weight:800;letter-spacing:-.05em}
+.prow .num strong{font-size:40px}
+.prow h3{letter-spacing:-.05em}
+.ui{border-radius:0;border-width:2px}
+.ui .row,.ui .ph-img{border-radius:0}
+.ui .pill{border-radius:0}
+.xp .role{font-family:var(--sans);font-weight:800;letter-spacing:-.03em}
+.xp ul{border-top:2px solid var(--plum)}
+.xp li{border-bottom:1px solid var(--plum)}
+
+/* contact + footer */
+#contact{background:var(--red)}
+#contact mark{color:var(--cream)}
+#contact .label,#contact .muted{color:var(--plum)}
+.pillbox{background:var(--cream);border:2px solid var(--plum);border-radius:0}
+.pillbox .btn{border-radius:0}
+.pillbox.plain:hover{background:var(--plum);color:#fff}
+footer{background:var(--plum);color:#E9E7DF}
+
+/* case studies */
+.cs-hero.dark{color:#fff}
+.cs-hero.dark .label,.cs-hero.dark .back{color:#fff}
+.cs-hero.dark .meta div{background:rgba(255,255,255,.14)}
+.cs-hero.dark .meta dt{color:#fff}
+.cs-hero h1{font-size:clamp(48px,7vw,110px)}
+.meta div{border-radius:0;background:rgba(255,255,255,.55)}
+.meta dt{font-size:12px;font-weight:800;letter-spacing:.13em;color:var(--plum)}
+.stat{border-radius:0;border:2px solid var(--plum);color:var(--plum)}
+.stat strong{font-size:clamp(32px,3.6vw,48px)}
+.cs-sec h2{font-size:clamp(32px,4vw,52px)}
+.dec{border-radius:0;border:1px solid var(--plum);border-left:8px solid var(--pc)}
+.cs-hero.dark ~ * .dec{border-left-color:var(--pc)}
+.opt{border-radius:0;border:1px solid var(--plum)}
+.opt .k{border-radius:0;font-family:var(--sans);font-weight:800}
+.opt.chosen{background:var(--pc-soft,var(--pc))}
+blockquote{border-radius:0;font-style:italic;font-size:clamp(24px,2.4vw,32px);line-height:1.25;border:2px solid var(--plum)}
+.next{border-top:2px solid var(--plum)}
+.next span{font-family:var(--sans);font-weight:800;letter-spacing:-.04em}
+.next a:hover span{text-decoration-color:var(--red);text-decoration-thickness:3px}
+
+/* ask-me chat */
+.ask-panel{border-radius:0;box-shadow:6px 6px 0 var(--plum);background:var(--cream)}
+.ask-head{border-bottom:2px solid var(--plum)}
+.ask-head b{font-family:var(--sans);font-weight:800;letter-spacing:-.03em}
+.ask-close{border-radius:0}
+.msg.me{border-radius:0;background:var(--butter);border:1.5px solid var(--plum)}
+.msg.bot .av{border-radius:0;font-family:var(--sans);font-weight:800}
+.chip{border-radius:0;background:var(--cream);backdrop-filter:none;-webkit-backdrop-filter:none;font-weight:700}
+.chip:hover{background:var(--butter)}
+.ask-bar{border-radius:0;box-shadow:6px 6px 0 var(--plum);background:var(--cream)}
+.ask-send{border-radius:0;background:var(--plum);color:var(--butter)}
+.ask-send:hover{transform:none;background:var(--red);color:#fff}
+
+/* ---------- homepage (concept E) ---------- */
+.E{background:var(--cream)}
+.E{--ink:#20201d;--paper:#fffdf5;font-family:"Inter Tight",Arial,sans-serif;background:var(--paper);color:var(--ink)}
+.E section{padding:clamp(48px,6vw,96px) max(5vw,20px)}.E a{font-weight:700;text-underline-offset:4px}.E h1{font-size:clamp(54px,10vw,160px);line-height:.84;letter-spacing:-.075em;margin:24px 0}.E h1 em,.E h2 em{font-family:"Instrument Serif",Georgia,serif;font-weight:400;color:#b6291d}.E h2{font-size:clamp(40px,6vw,90px);line-height:.95;letter-spacing:-.055em;margin:15px 0 25px}.E p{font-size:18px;line-height:1.55;max-width:58ch}.E .k{font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.E .split{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(24px,5vw,80px);align-items:center}.E .hero{background:#ffdc37}.E .art{position:relative}.E .art svg{display:block;width:100%;height:auto}.E .note{display:none;background:#fffdf5;color:#20201d;border:2px dashed #20201d;padding:14px;margin:12px 0;font:14px/1.5 Arial}.E.annotated .note{display:block}.E .toggle{background:#20201d;color:white;border:0;padding:12px 16px;font-weight:bold;cursor:pointer}.E .button{display:inline-block;background:#20201d;color:white;padding:14px 20px;margin-top:22px;text-decoration:none}.E .cases{display:grid;grid-template-columns:1fr 1fr;gap:45px 30px}.E .case h3{font-size:clamp(28px,4vw,54px);letter-spacing:-.05em;line-height:1;margin:12px 0}.E .case .metric{border-top:2px solid;padding-top:12px;margin-top:18px}.E .metric b{font-size:40px;letter-spacing:-.05em}.E .cover{position:relative;aspect-ratio:5/4;overflow:hidden}.E .cover svg{width:100%;height:100%}.E .screen{position:absolute;right:8%;bottom:9%;width:62%;background:#fffdf5;border:2px solid #20201d;padding:12px;transform:rotate(-4deg);box-shadow:5px 5px #20201d;font-size:12px}.E .screen i{display:block;height:12px;background:#ddd;margin:8px 0}.E .manifest{background:#243ddc;color:white}.E .manifest h2 em{color:#ffdc37}.E .principle{border-top:1px solid #ffffff88;padding:16px 0;font-size:clamp(20px,3vw,35px);font-weight:700}.E .ai{background:#c5df75}.E .play{background:#f7a8cc}.E .gallery{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px}.E .sample{aspect-ratio:4/5;display:grid;place-items:center;background:#fffdf5;border:1px solid;padding:20px;text-align:center;font:italic 26px Georgia}.E .portrait{min-height:220px;background:#ffdc37;display:grid;place-items:center;text-align:center}.E .portrait img{max-height:400px}.E .portrait span{padding:20px}.E .mark{width:180px;max-width:80%;display:block;margin:12px 0}.E .intro{border-top:2px solid;padding-top:18px}.E .caption{font-size:12px;margin-top:8px}@media(max-width:900px){.E .split,.E .cases{grid-template-columns:1fr}.E .gallery{grid-template-columns:1fr 1fr}.E .hero .art{max-width:480px}}@media(max-width:450px){.E .gallery{grid-template-columns:1fr}}
+.E .expertise{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:30px}.E .expertise article{border-top:1px solid #ffffff88;padding-top:18px}.E .expertise h3{font-size:24px;margin-bottom:10px}.E .expertise p{font-size:17px}.E .case .k{margin-top:18px}.E .secondary-metric{font-size:15px;margin-top:8px}.E .play .gallery{max-width:900px}.E .hero h1{font-size:clamp(54px,8vw,125px)}@media(max-width:760px){.E .expertise{grid-template-columns:1fr 1fr}}@media(max-width:480px){.E .expertise{grid-template-columns:1fr}}
+.E .hero{padding-top:clamp(28px,4vw,56px)}
+.E .more{margin-top:18px}
 </style>
 </head>
 <body>
@@ -316,127 +444,24 @@ body.has-ask footer{padding-bottom:0}
 
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="#top"><span>Jess</span></a>
+    <a class="logo" href="#top" data-nav="home">Jess Ferian <i aria-hidden="true">✳</i></a>
     <nav class="main" aria-label="Main">
-      <a href="#top" class="hide-sm" data-nav="home">Home</a>
       <a href="#work" data-nav="work">Work</a>
+      <a href="#e-play" class="hide-sm">Playground</a>
       <a href="#about" data-nav="about">About</a>
-      <a class="btn" href="#contact">Let's chat</a>
+      <a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
 
-<main id="home">
-  <section class="sec hero band-sun" id="top">
-    <div class="wrap hero-grid">
-      <div class="hero-text">
-        <p class="label">Hi, I'm Jess · Senior Product Designer</p>
-        <h1 class="h1-long">I connect customer insights with business opportunities to shape what comes <mark>next</mark>.</h1>
-        <p class="lead">I dig into complex problems, turn research into insights, and look for opportunities that fit the business. Then I shape the direction through discovery, prototyping and design that weighs user needs, technical constraints and commercial goals. Right now, that's B2B tools for car dealerships at Carsales.</p>
-        <div class="ctas">
-          <a class="btn" href="#work">See my work</a>
-          <a class="btn secondary" href="#about">More about me</a>
-        </div>
-      </div>
-      <div class="hero-art">
-        <div class="arch photo-arch"><img src="jess-portrait.webp" alt="Portrait of Jess smiling, wearing a white shirt" width="760" height="1140"></div>
-        <span class="sticker" style="--rot:-8deg;left:-14%;top:14%">Customer insight</span>
-        <span class="sticker accent" style="--rot:7deg;right:-12%;top:34%;animation-delay:.1s">Product strategy</span>
-        <span class="sticker" style="--rot:-4deg;left:-10%;bottom:16%;animation-delay:.2s">Strategic design</span>
-        <span class="sticker" style="--rot:5deg;right:-6%;bottom:4%;animation-delay:.3s">AI with care</span>
-          <span class="confetti dot" style="width:22px;height:22px;background:var(--p-mint);left:-8%;top:30%"></span>
-          <span class="confetti sq" style="width:16px;height:16px;background:var(--p-lilac);right:-4%;top:-2%;transform:rotate(20deg)"></span>
-          <span class="confetti dot" style="width:12px;height:12px;background:var(--white);right:-10%;bottom:30%"></span>
-          <span class="confetti sq" style="width:14px;height:14px;background:var(--band-pink);left:4%;bottom:-3%;transform:rotate(-15deg)"></span>
-      </div>
-    </div>
-  </section>
+<main id="home" class="E">
+<section class="hero" id="top"><div class="split"><div><h1>Serious<br>problems.<br>Curious<br><em>solutions.</em></h1><svg class="mark" viewBox="0 0 180 20" aria-hidden="true"><path d="M3 13Q60 1 174 8M12 17Q85 8 162 13" fill="none" stroke="#20201d" stroke-width="4" stroke-linecap="round"/></svg><p class="intro"><b>Senior Product Designer.</b> I connect customer insights with business opportunities to shape what comes next. </p><a class="button" href="#e-work">See selected work ↘</a></div><div class="art"><svg viewBox="0 0 480 530" role="img" aria-label="Simulated handmade paper collage placeholder"><defs><filter id="e-rough"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="7"/><feDisplacementMap in="SourceGraphic" scale="9"/></filter><filter id="e-grain"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" stitchTiles="stitch"/></filter></defs><g filter="url(#e-rough)"><path fill="#243ddc" d="M95 40L215 112 365 28 350 190 455 260 325 315 360 485 190 410 55 500 95 310 15 215 145 175Z"/><path fill="#f7a8cc" d="M170 130Q320 80 365 230Q390 370 235 395Q110 355 130 240Z"/><path fill="#ed382c" d="M180 190Q220 130 255 195Q305 130 335 200L250 310Z"/><path fill="#fffdf5" d="M65 365Q175 270 290 365Q180 450 65 365Z"/><circle cx="177" cy="365" r="32" fill="#20201d"/><path fill="#c5df75" d="M335 350L435 315 415 455 320 470Z"/></g><rect width="480" height="530" filter="url(#e-grain)" opacity=".14" style="mix-blend-mode:multiply"/></svg></div></div></section>
 
-  <section class="sec" id="how">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="label">How I work</p>
-        <h2>Five principles behind my work.</h2>
-      </div>
-      <div class="habits habits5">
-        <div class="card habit"><div class="ill"><svg viewBox="0 0 200 165" aria-hidden="true"><polygon fill="#F9C3D6" points="174.0,82.0 154.6,94.5 166.7,114.1 143.8,116.9 146.1,139.9 124.3,132.5 116.5,154.1 100.0,138.0 83.5,154.1 75.7,132.5 53.9,139.9 56.2,116.9 33.3,114.1 45.4,94.5 26.0,82.0 45.4,69.5 33.3,49.9 56.2,47.1 53.9,24.1 75.7,31.5 83.5,9.9 100.0,26.0 116.5,9.9 124.3,31.5 146.1,24.1 143.8,47.1 166.7,49.9 154.6,69.5"/>
-<g fill="none" stroke="#34122B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="42" y="38" width="104" height="78" rx="10" fill="#fff"/><path d="M42 54 H146"/>
-<circle cx="52" cy="46" r="2"/><circle cx="60" cy="46" r="2"/>
-<rect x="54" y="66" width="44" height="14" rx="7" fill="#C6EDCB"/><path d="M58 92 H118 M58 102 H100"/>
-<circle cx="140" cy="108" r="22" fill="#fff"/><path d="M156 124 L174 142"/>
-<path d="M130 108 q10 -10 20 0 q-10 10 -20 0z"/><circle cx="140" cy="108" r="3" fill="#34122B"/></g>
-<path d="M34 33 Q34 40 41 40 Q34 40 34 47 Q34 40 27 40 Q34 40 34 33Z" fill="#34122B"/><path d="M168 30 Q168 36 174 36 Q168 36 168 42 Q168 36 162 36 Q168 36 168 30Z" fill="#34122B"/></svg></div><h3>Understand before solving</h3><p>I spend time on the problem first: who it affects, what's really causing it, and what we don't know yet.</p></div>
-        <div class="card habit"><div class="ill"><svg viewBox="0 0 200 165" aria-hidden="true"><g fill="#C6EDCB"><circle cx="140.0" cy="82.0" r="26"/><circle cx="132.4" cy="105.5" r="26"/><circle cx="112.4" cy="120.0" r="26"/><circle cx="87.6" cy="120.0" r="26"/><circle cx="67.6" cy="105.5" r="26"/><circle cx="60.0" cy="82.0" r="26"/><circle cx="67.6" cy="58.5" r="26"/><circle cx="87.6" cy="44.0" r="26"/><circle cx="112.4" cy="44.0" r="26"/><circle cx="132.4" cy="58.5" r="26"/><circle cx="100" cy="82" r="46"/></g>
-<g fill="none" stroke="#34122B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="96" cy="88" r="44" fill="#fff"/><circle cx="96" cy="88" r="34"/><circle cx="96" cy="88" r="10" fill="#FFE36E"/>
-<path d="M62 84 Q78 80 86 86 M130 84 Q114 80 106 86 M96 98 V122"/>
-<circle cx="152" cy="46" r="16" fill="#FFE36E"/><path d="M145 46 l5 5 l9 -10"/>
-<path d="M44 46 c-6 -8 -16 0 -8 8 l8 8 l8 -8 c8 -8 -2 -16 -8 -8z" fill="#F9C3D6"/></g>
-<path d="M160 112 Q160 118 166 118 Q160 118 160 124 Q160 118 154 118 Q160 118 160 112Z" fill="#34122B"/><path d="M36 107 Q36 112 41 112 Q36 112 36 117 Q36 112 31 112 Q36 112 36 107Z" fill="#34122B"/></svg></div><h3>Connect people and business</h3><p>A good outcome works for customers and for the business. I look for the place where the two line up.</p></div>
-        <div class="card habit"><div class="ill"><svg viewBox="0 0 200 165" aria-hidden="true"><polygon fill="#DAD6FF" points="174.0,82.0 154.1,96.5 164.1,119.0 139.6,121.6 137.0,146.1 114.5,136.1 100.0,156.0 85.5,136.1 63.0,146.1 60.4,121.6 35.9,119.0 45.9,96.5 26.0,82.0 45.9,67.5 35.9,45.0 60.4,42.4 63.0,17.9 85.5,27.9 100.0,8.0 114.5,27.9 137.0,17.9 139.6,42.4 164.1,45.0 154.1,67.5"/>
-<g fill="none" stroke="#34122B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M30 40 h66 a10 10 0 0 1 10 10 v28 a10 10 0 0 1 -10 10 h-46 l-12 12 v-12 h-8 a10 10 0 0 1 -10 -10 v-28 a10 10 0 0 1 10 -10z" fill="#fff"/>
-<path d="M50 74 L76 50 L84 58 L58 82 L48 84 Z" fill="#FFE36E"/>
-<path d="M104 80 h66 a10 10 0 0 1 10 10 v28 a10 10 0 0 1 -10 10 h-8 v12 l-12 -12 h-46 a10 10 0 0 1 -10 -10 v-28 a10 10 0 0 1 10 -10z" fill="#fff"/>
-<path d="M126 96 l-10 9 l10 9 M152 96 l10 9 l-10 9 M144 94 l-10 22"/></g>
-<path d="M100 26 Q100 32 106 32 Q100 32 100 38 Q100 32 94 32 Q100 32 100 26Z" fill="#34122B"/><path d="M42 123 Q42 128 47 128 Q42 128 42 133 Q42 128 37 128 Q42 128 42 123Z" fill="#34122B"/><path d="M176 55 Q176 60 181 60 Q176 60 176 65 Q176 60 171 60 Q176 60 176 55Z" fill="#34122B"/></svg></div><h3>Challenge assumptions</h3><p>I question the brief, the rules and my own first ideas, then test them with customers, data and engineering.</p></div>
-        <div class="card habit"><div class="ill"><svg viewBox="0 0 200 165" aria-hidden="true"><g fill="#F9C3D6"><circle cx="138.0" cy="82.0" r="28"/><circle cx="126.9" cy="108.9" r="28"/><circle cx="100.0" cy="120.0" r="28"/><circle cx="73.1" cy="108.9" r="28"/><circle cx="62.0" cy="82.0" r="28"/><circle cx="73.1" cy="55.1" r="28"/><circle cx="100.0" cy="44.0" r="28"/><circle cx="126.9" cy="55.1" r="28"/><circle cx="100" cy="82" r="46"/></g>
-<g fill="none" stroke="#34122B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="24" y="18" width="152" height="128" rx="16" stroke-dasharray="7 9"/>
-<path d="M100 84 L56 50 M100 84 L148 48 M100 84 L52 120 M100 84 L150 122 M100 84 L100 30 M56 50 L100 30 M148 48 L150 122"/>
-<circle cx="56" cy="50" r="10" fill="#fff"/><circle cx="148" cy="48" r="10" fill="#fff"/><circle cx="52" cy="120" r="10" fill="#fff"/><circle cx="150" cy="122" r="10" fill="#C6EDCB"/><circle cx="100" cy="30" r="9" fill="#DAD6FF"/><circle cx="100" cy="84" r="17" fill="#FFE36E"/></g>
-<path d="M30 140 Q30 146 36 146 Q30 146 30 152 Q30 146 24 146 Q30 146 30 140Z" fill="#34122B"/><path d="M180 12 Q180 17 185 17 Q180 17 180 22 Q180 17 175 17 Q180 17 180 12Z" fill="#34122B"/></svg></div><h3>Design for the bigger picture</h3><p>Every feature sits inside a wider system. I think about how a change affects other teams, platforms and the steps around it.</p></div>
-        <div class="card habit"><div class="ill"><svg viewBox="0 0 200 165" aria-hidden="true"><g fill="#FFEDA6"><circle cx="138.0" cy="82.0" r="30"/><circle cx="126.9" cy="108.9" r="30"/><circle cx="100.0" cy="120.0" r="30"/><circle cx="73.1" cy="108.9" r="30"/><circle cx="62.0" cy="82.0" r="30"/><circle cx="73.1" cy="55.1" r="30"/><circle cx="100.0" cy="44.0" r="30"/><circle cx="126.9" cy="55.1" r="30"/><circle cx="100" cy="82" r="46"/></g>
-<g fill="none" stroke="#34122B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M28 92 C 34 58, 58 128, 62 84 S 88 52, 82 100 S 104 116, 106 84"/>
-<path d="M106 84 L 150 84"/><path d="M140 73 L152 84 L140 95"/>
-<rect x="152" y="66" width="34" height="36" rx="8" fill="#fff"/><path d="M161 84 l6 6 l11 -13"/></g>
-<path d="M46 31 Q46 38 53 38 Q46 38 46 45 Q46 38 39 38 Q46 38 46 31Z" fill="#34122B"/><path d="M170 35 Q170 40 175 40 Q170 40 170 45 Q170 40 165 40 Q170 40 170 35Z" fill="#34122B"/><path d="M118 125 Q118 130 123 130 Q118 130 118 135 Q118 130 113 130 Q118 130 118 125Z" fill="#34122B"/></svg></div><h3>Make complexity understandable</h3><p>I look for the simplest model that still covers real cases, so complex rules, data and AI make sense to the people using them.</p></div>
-      </div>
-    </div>
-  </section>
+<section class="manifest" id="e-expertise"><div class="k">What I bring</div><h2>Good design starts <em>before the screen.</em></h2><div class="expertise"><article><h3>Customer insights & discovery</h3><p>Uncovering unmet needs and questioning assumptions before committing to a solution.</p></article><article><h3>Product strategy</h3><p>Connecting customer insights with business objectives to shape product direction.</p></article><article><h3>Systems thinking & complex products</h3><p>Making interconnected workflows and business rules easier to understand and evolve.</p></article><article><h3>AI & product innovation</h3><p>Designing intelligent experiences with trust, transparency and human control.</p></article><article><h3>Facilitation & design leadership</h3><p>Bringing perspectives together and making complex decisions tangible.</p></article></div></section><section id="e-work"><h2>Selected <em>work.</em></h2><p>A selection of complex problems, product decisions and measurable outcomes.</p><div class="cases" id="e-cases" style="margin-top:35px"></div></section>
 
-  <section class="sec band-plum">
-    <div class="wrap two">
-      <div class="sec-head">
-        <p class="label">Designing with AI</p>
-        <h2>AI can help. People stay <mark>responsible</mark>.</h2>
-      </div>
-      <div class="prose">
-        <p class="muted">I'm designing AI photo enhancement for dealers, where a photo is also a record of a car's condition. The work is less about the Enhance button and more about what comes after it.</p>
-        <div class="flow" aria-label="Review flow"><span class="tag">Enhance</span>→<span class="tag">Inspect</span>→<span class="tag">Compare</span>→<span class="tag">Confirm accuracy</span>→<span class="tag on">Approve</span></div>
-        <p><a class="link" href="#ai-photo">Read the case study</a></p>
-      </div>
-    </div>
-  </section>
 
-  <section class="sec" id="selected">
-    <div class="wrap">
-      <div class="sec-head row">
-        <div><p class="label">Work I'm proud of</p><h2>Selected case studies</h2></div>
-        <a class="btn secondary" href="#work">See all work</a>
-      </div>
-      <div class="projects" id="cards"></div>
-    </div>
-  </section>
-
-  <section class="sec band-pink" id="intro">
-    <div class="wrap two">
-      <div class="sec-head">
-        <p class="label">A bit about me</p>
-        <h2>I start with the problem, not the screen.</h2>
-      </div>
-      <div class="prose">
-        <p>Since 2022 I've worked at Carsales (CAR Group) on Nexgate, the B2B platform car dealerships use to manage stock, prepare listings, publish to marketplaces and read the market.</p>
-        <p>I'm curious about why people do what they do. A lot of my work starts before the problem is clear, when the answer depends on customers, Product, engineering and other teams seeing the same thing. I like working through that uncertainty together until the direction is clear.</p>
-        <p>Lately that's meant automation and AI: where they can take work off dealers, and where a person still needs to stay in charge.</p>
-        <p><a class="link" href="#about">More about me</a></p>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec alt">
-    <div class="wrap">
-      <div class="sec-head"><p class="label">Experience</p><h2>Where I've worked</h2></div>
-      <div class="xp"><ul class="xp-list"></ul></div>
-    </div>
-  </section>
+<section id="e-about"><div class="split"><div><h2>A curious mind. <em>A pair of hands.</em></h2><p>I'm drawn to problems that don't have obvious answers. My work sits somewhere between understanding people, untangling complex systems and figuring out what a product could become. Outside work, I'm usually making something. For me, making things and making sense of things aren't all that different.</p><p class="more"><a class="link" href="#about">More about me</a></p></div><div><div class="portrait"><img src="jess-portrait.webp" alt="Jess portrait" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span hidden>Portrait placeholder<br>Original photograph needed</span></div></div></div></section>
+<section class="play" id="e-play"><h2>This used to be <em>my playground.</em></h2><p>A curated collection of things I make when nobody writes a brief.</p><div class="gallery" style="margin-top:30px"><div><div class="sample" style="background:#ffdc37">Painting<br>photo here</div></div><div><div class="sample" style="background:#243ddc;color:white">Embroidery<br>detail here</div></div><div><div class="sample">Paper<br>experiment here</div></div></div></section>
 </main>
 
 <main id="aboutPage" hidden>
@@ -489,9 +514,9 @@ body.has-ask footer{padding-bottom:0}
     <div class="wrap">
       <div class="sec-head"><p class="label">What I bring</p><h2>Three strengths I bring to a team.</h2></div>
       <div class="grid3">
-        <div class="card"><div class="icon" style="font-family:var(--serif);font-weight:400;font-size:20px">1</div><h3>Customer insight</h3><p>I use research like card sorts, concept tests and co-design with dealers to understand what people actually need before deciding what to build.</p></div>
-        <div class="card"><div class="icon" style="font-family:var(--serif);font-weight:400;font-size:20px">2</div><h3>Product strategy</h3><p>I connect what I learn to business goals, like cutting manual work, winning back a customer or moving off a costly system, so design decisions support where the product is going.</p></div>
-        <div class="card"><div class="icon" style="font-family:var(--serif);font-weight:400;font-size:20px">3</div><h3>Strategic design</h3><p>I design the system, not just the screen: the rules, states and recovery that make complex tools and AI clear, trustworthy and easy to reverse.</p></div>
+        <div class="card"><div class="icon" style="font-weight:800;font-size:20px">1</div><h3>Customer insight</h3><p>I use research like card sorts, concept tests and co-design with dealers to understand what people actually need before deciding what to build.</p></div>
+        <div class="card"><div class="icon" style="font-weight:800;font-size:20px">2</div><h3>Product strategy</h3><p>I connect what I learn to business goals, like cutting manual work, winning back a customer or moving off a costly system, so design decisions support where the product is going.</p></div>
+        <div class="card"><div class="icon" style="font-weight:800;font-size:20px">3</div><h3>Strategic design</h3><p>I design the system, not just the screen: the rules, states and recovery that make complex tools and AI clear, trustworthy and easy to reverse.</p></div>
       </div>
     </div>
   </section>
@@ -525,7 +550,7 @@ body.has-ask footer{padding-bottom:0}
         <p class="lead">Work from Nexgate at Carsales. Each one starts with a business problem and shows how research and design shaped the direction.</p>
       </div>
       <div class="hero-art" style="max-width:300px">
-        <div class="arch" style="aspect-ratio:1;border-radius:50%;place-items:center"><div><span style="display:block;font-family:var(--serif);font-size:88px;line-height:1">4</span><span style="font-weight:700">case studies</span></div></div>
+        <div class="arch" style="aspect-ratio:1;border-radius:50%;place-items:center"><div><span style="display:block;font-weight:800;letter-spacing:-.06em;font-size:96px;line-height:1">4</span><span style="font-weight:700">case studies</span></div></div>
         <span class="sticker" style="--rot:-8deg;left:-16%;top:10%">Discovery</span>
         <span class="sticker accent" style="--rot:6deg;right:-14%;top:42%;animation-delay:.1s">AI</span>
         <span class="sticker" style="--rot:4deg;left:-6%;bottom:2%;animation-delay:.2s">Systems</span>
@@ -586,11 +611,11 @@ body.has-ask footer{padding-bottom:0}
 </div>
 
 <script>
-const C = {sun:"var(--p-butter)", pink:"var(--p-pink)", cobalt:"var(--p-lilac)", mint:"var(--p-mint)"};
+const C = {sun:"#FFDC37", pink:"#F7A8CC", blue:"#243DDC", mint:"#C5DF75"};
 
 const studies = [
 {
-  id:"inventory-list", color:C.sun, tag:"Inventory redesign · Part 1 · Discovery",
+  id:"inventory-list", color:C.blue, dark:true, soft:"#C9D1FF", tag:"Inventory redesign · Part 1 · Discovery",
   title:"Inventory List",
   sub:"Bringing three pages into one, so dealers can spot, price and promote stock in one place.",
   focus:"Discovery and product direction. Bringing three teams and three products together, then using dealer testing and usage data to decide what one page should do.",
@@ -639,7 +664,7 @@ const studies = [
   ]
 },
 {
-  id:"inventory-details", color:C.cobalt, tag:"Inventory redesign · Part 2 · Research",
+  id:"inventory-details", color:C.pink, tag:"Inventory redesign · Part 2 · Research",
   title:"Inventory Details",
   sub:"Redesigning the vehicle details page so dealers can see what's happening with a car and act on it in one place.",
   focus:"Research-led structure and complex data. Using a card sort to decide what the page leads with, and fixing a status model without breaking more than 50 integrations.",
@@ -734,7 +759,7 @@ const studies = [
   ]
 },
 {
-  id:"ai-photo", color:C.pink, tag:"Emerging tech · Responsible AI",
+  id:"ai-photo", color:C.sun, tag:"Emerging tech · Responsible AI",
   title:"AI Photo Enhancement",
   sub:"Designing trust, review and recovery around an AI feature, so dealers stay in control of what they publish.",
   focus:"Emerging technology and trust. Deciding where AI should and shouldn't act, and designing review and recovery so a person stays responsible for what's published.",
@@ -794,17 +819,20 @@ const studies = [
 const CV_URL = "";
 if (CV_URL){ const cv=document.getElementById("cvLink"); cv.href=CV_URL; cv.hidden=false; }
 
-// Home cards
-document.getElementById("cards").innerHTML = studies.map(s => `
-  <a class="pcard" href="#${s.id}">
-    <div class="art" style="background:${s.color}">${s.art}</div>
-    <div class="body">
-      <span class="kicker">${s.tag}</span>
-      <h3>${s.title}</h3>
-      <p>${s.card}</p>
-      <div class="num"><strong>${s.metric[0]}</strong><span>${s.metric[1]}</span></div>
-    </div>
-  </a>`).join("");
+// Home: selected work (concept E)
+const dArt = [
+ `<g class="g g1"><rect x="90" y="110" width="110" height="34" fill="#FFFDF5"/><rect x="90" y="170" width="110" height="34" fill="#F7A8CC"/><rect x="90" y="230" width="110" height="34" fill="#FFDC37"/></g><path d="M228 187 h40 m-14 -14 l14 14 l-14 14" fill="none" stroke="#FFFDF5" stroke-width="8"/><g class="g g2"><rect x="292" y="110" width="118" height="154" fill="#ED382C"/></g>`,
+ `<g class="g g1"><rect x="110" y="80" width="140" height="240" fill="#20201D"/><g fill="#FFFDF5"><rect x="132" y="120" width="96" height="16"/><rect x="132" y="156" width="70" height="16"/><rect x="132" y="192" width="84" height="16"/></g></g><g class="g g2"><rect x="250" y="80" width="140" height="240" fill="#FFFDF5"/><circle cx="320" cy="140" r="20" fill="#ED382C"/><circle cx="320" cy="200" r="20" fill="#243DDC"/><circle cx="320" cy="260" r="20" fill="#20201D"/></g>`,
+ `<g fill="#20201D"><rect x="196" y="70" width="14" height="260"/><rect x="290" y="70" width="14" height="260"/></g><g class="g g1">${[110,170,230].map(y=>`<circle cx="250" cy="${y}" r="20" fill="#FFFDF5"/>`).join("")}<circle cx="250" cy="290" r="20" fill="#FFFDF5"/></g><g class="g g2"><circle cx="130" cy="200" r="26" fill="#ED382C"/></g>`,
+ `<g class="g g1"><circle cx="210" cy="200" r="110" fill="#20201D"/><path d="M210 90 A110 110 0 0 1 210 310Z" fill="#FFFDF5"/></g><g class="g g2"><circle cx="300" cy="200" r="110" fill="none" stroke="#ED382C" stroke-width="16"/></g>`
+];
+const EW = [
+{id:'inventory-list', title:'Inventory transformation', tags:'B2B SaaS · Platform redesign · Systems', desc:'Bringing fragmented dealership workflows into one connected inventory experience.', metric:'29% → 61%', detail:'Satisfied dealers, two months after Details rollout', extra:'+303% leads from one new link, at peak', art:0},
+{id:'automation-rules', title:'Distribution automation', tags:'Automation · B2B SaaS · Business rules', desc:'Turning support requests into self-service rules for dealerships.', metric:'+124%', detail:'Dealers using rules', art:2},
+{id:'ai-photo', title:'Intelligent media', tags:'AI UX · Responsible design · Media', desc:'Improving vehicle photos while preserving the integrity of the original.', metric:'In build', detail:'Pilot planned for mid-January 2027', art:3},
+{id:null, title:'Personalising car buying', tags:'Product strategy · Discovery · Personalisation', desc:'Exploring more relevant vehicle listing experiences and shaping future product direction.', metric:'Roadmap influence', detail:'Concepts incorporated into planning; discovery ongoing', art:1}
+];
+document.getElementById('e-cases').innerHTML=EW.map((w,i)=>`<article class="case"><div class="cover" style="background:${['#243ddc','#c5df75','#ffdc37','#f7a8cc'][i]}"><svg viewBox="0 0 500 400" aria-hidden="true"><g filter="url(#e-rough)">${dArt[w.art]}</g></svg><div class="screen">PRODUCT IMAGE PLACEHOLDER<i></i><i></i><i></i></div></div><p class="k">${w.tags}</p><h3>${w.title}</h3><p>${w.desc}</p><p class="metric"><b>${w.metric}</b><br>${w.detail}</p>${w.extra?`<p class="secondary-metric">${w.extra}</p>`:''}${w.id?`<a class="button" href="#${w.id}">View project ↗</a>`:'<p class="caption">Case study in preparation</p>'}</article>`).join('');
 
 // Work page rows
 const facts = {
@@ -850,7 +878,7 @@ function block(b){
 function renderCase(s){
   const i = studies.indexOf(s), nx = studies[(i+1)%studies.length];
   return `
-  <section class="sec cs-hero">
+  <section class="sec cs-hero${s.dark?" dark":""}">
     <div class="wrap">
       <a class="back" href="#work">← All work</a>
       <p class="label">${s.tag}</p>
@@ -887,13 +915,16 @@ function show(name, title){
 function route(){
   const id = location.hash.slice(1);
   const s = studies.find(x=>x.id===id);
-  if (s){ views.case.style.setProperty("--pc", s.color); views.case.innerHTML = renderCase(s); show("case", s.title + " · Jess"); return; }
+  if (s){ views.case.style.setProperty("--pc", s.color); views.case.style.setProperty("--pc-soft", s.soft || s.color); views.case.innerHTML = renderCase(s); show("case", s.title + " · Jess"); return; }
   if (id==="about") return show("about","About · Jess");
   if (id==="work") return show("work","Work · Jess");
-  if (!id || id==="top") return show("home","Jess · Product Design");
+  if (!id || id==="top") return show("home","Jess Ferian · Product Design");
   // Any other anchor (like #contact) scrolls within the current page
   const el = document.getElementById(id);
-  if (el) el.scrollIntoView({behavior:"smooth"});
+  if (!el) return;
+  const owner = Object.entries(views).find(([k,v]) => v.contains(el));
+  if (owner && owner[1].hidden) show(owner[0], owner[0]==="home" ? "Jess Ferian · Product Design" : document.title);
+  requestAnimationFrame(() => el.scrollIntoView({behavior:"smooth"}));
 }
 window.addEventListener("hashchange", route);
 route();
